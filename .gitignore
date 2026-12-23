@@ -12,5 +12,3 @@ packages/
 *.mdf
 *.ldf
 appsettings.json
-config.bat
-node_modules
